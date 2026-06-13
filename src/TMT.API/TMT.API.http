@@ -1,0 +1,6 @@
+@TMT.API_HostAddress = http://localhost:5059
+
+GET {{TMT.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
